@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Hub | Oluwakorede Garbson</title>
+    <!-- This link allows us to use icons like WhatsApp and Instagram -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://via.placeholder.com" alt="Profile" class="profile-img">
+        <h1>Oluwakorede Garbson</h1>
+        <p class="tagline">The Modern Generation | Future Hub</p>
+
+        <div class="links">
+            <!-- Icons added inside the buttons using <i> tags -->
+            <a href="https://x.com" target="_blank" class="link-btn">
+                <i class="fab fa-x-twitter"></i> X (Twitter)
+            </a>
+            <a href="https://facebook.com" target="_blank" class="link-btn">
+                <i class="fab fa-facebook"></i> Facebook
+            </a>
+            <a href="https://instagram.com" target="_blank" class="link-btn">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://wa.me" target="_blank" class="link-btn">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://t.me" target="_blank" class="link-btn">
+                <i class="fab fa-telegram"></i> Telegram
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
